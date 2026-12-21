@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c31d8um4xwsmt"]
+
+[ext_resource type="Script" uid="uid://uw6e2htmp45y" path="res://UI/Windows/SettingsMenu/EasingTypeMenuButton.cs" id="1_lbqto"]
+
+[node name="Settings" type="Control" unique_id=822338226]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="." unique_id=748711010]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="VBoxContainer" unique_id=1737772302]
+layout_mode = 2
+
+[node name="EasingType" type="MenuButton" parent="VBoxContainer/VBoxContainer2" unique_id=90574113]
+layout_mode = 2
+text = "Easing Type"
+script = ExtResource("1_lbqto")

@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c01voyvcmvvng"]
+
+[ext_resource type="Script" uid="uid://c4cx17mulp1oq" path="res://UI/FloatingWindow.cs" id="1_yk3up"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ycx8b"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pcpk2"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_blend = true
+
+[node name="FloatingWindow" type="PanelContainer" unique_id=873666377]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yk3up")
+metadata/_custom_type_script = "uid://c4cx17mulp1oq"
+
+[node name="RootVBox" type="VBoxContainer" parent="." unique_id=875975865]
+layout_mode = 2
+
+[node name="TitleBar" type="HBoxContainer" parent="RootVBox" unique_id=9271615]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+custom_maximum_size = Vector2(-1, 28)
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="RootVBox/TitleBar" unique_id=1963783047]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ycx8b")
+text = "Window Title"
+
+[node name="Spacer" type="Control" parent="RootVBox/TitleBar" unique_id=1965120363]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="CloseButton" type="Button" parent="RootVBox/TitleBar" unique_id=625706137]
+unique_name_in_owner = true
+layout_mode = 2
+text = "X"
+
+[node name="ContentContainer" type="PanelContainer" parent="RootVBox" unique_id=171219981]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pcpk2")
+
+[node name="ContentHost" type="PanelContainer" parent="RootVBox/ContentContainer" unique_id=146990443]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3

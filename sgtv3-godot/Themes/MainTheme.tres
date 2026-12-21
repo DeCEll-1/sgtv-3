@@ -1,0 +1,16 @@
+[gd_resource type="Theme" format=3 uid="uid://kday6yxi7l6c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gt1f0"]
+bg_color = Color(0.20655426, 0.2065543, 0.20655417, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3yihd"]
+bg_color = Color(0.31135654, 0.31135657, 0.31135654, 1)
+
+[resource]
+MarginContainer/constants/margin_bottom = 8
+MarginContainer/constants/margin_left = 8
+MarginContainer/constants/margin_right = 8
+MarginContainer/constants/margin_top = 8
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_gt1f0")
+PanelContainer_Editable/base_type = &"PanelContainer"
+PanelContainer_Editable/styles/panel = SubResource("StyleBoxFlat_3yihd")

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bedhoct7stqt4"]
+
+[ext_resource type="PackedScene" uid="uid://dca0lnh2el1iu" path="res://SystemView/SystemView.tscn" id="1_iax00"]
+[ext_resource type="Script" uid="uid://jv6iqj0w8my7" path="res://SystemView/UI/SubViewportValues.cs" id="2_4utb0"]
+
+[node name="SystemView" type="Control" unique_id=821681184]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="SystemViewController" type="PanelContainer" parent="." unique_id=1796044620]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="SystemViewController" unique_id=873512358]
+layout_mode = 2
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="SystemViewController/SubViewportContainer" unique_id=580890234]
+handle_input_locally = false
+size = Vector2i(1152, 648)
+render_target_update_mode = 4
+
+[node name="Master" parent="SystemViewController/SubViewportContainer/SubViewport" unique_id=2037279524 instance=ExtResource("1_iax00")]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SystemViewController" unique_id=1701974210]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SystemViewController/VBoxContainer" unique_id=1403400225]
+layout_mode = 2
+
+[node name="SubViewportValues" type="Label" parent="SystemViewController/VBoxContainer/HBoxContainer" unique_id=1731331397]
+layout_mode = 2
+text = "targetPos: "
+script = ExtResource("2_4utb0")

@@ -1,0 +1,40 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="SGTV3"
+run/main_scene="uid://ho5a2bme7p00"
+config/features=PackedStringArray("4.7", "C#", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+SettingsNode="*uid://dakw6uevgiasi"
+
+[dotnet]
+
+project/assembly_name="SGTV3"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/previous-tab/plugin.cfg")
+
+[gui]
+
+theme/custom="uid://kday6yxi7l6c"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

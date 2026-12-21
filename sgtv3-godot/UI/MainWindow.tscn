@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://ho5a2bme7p00"]
+
+[ext_resource type="Theme" uid="uid://kday6yxi7l6c" path="res://Themes/MainTheme.tres" id="1_dflpw"]
+[ext_resource type="PackedScene" uid="uid://c01voyvcmvvng" path="res://UI/FloatingWindow.tscn" id="2_e187l"]
+[ext_resource type="PackedScene" uid="uid://bedhoct7stqt4" path="res://SystemView/UI/SystemViewWindow.tscn" id="5_g4yr8"]
+[ext_resource type="PackedScene" uid="uid://c31d8um4xwsmt" path="res://UI/Windows/SettingsMenu/Settings.tscn" id="7_8rtf6"]
+
+[node name="MainView" type="Control" unique_id=1433987941]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_dflpw")
+
+[node name="Background" type="Panel" parent="." unique_id=1123277451]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WindowLayer" type="Control" parent="." unique_id=437898668]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SystemWindow" parent="WindowLayer" unique_id=873666377 instance=ExtResource("2_e187l")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 127.0
+offset_bottom = 32.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="SystemView" parent="WindowLayer/SystemWindow" unique_id=1053681508 instance=ExtResource("5_g4yr8")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SettingsWindow" parent="WindowLayer" unique_id=616897375 instance=ExtResource("2_e187l")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 127.0
+offset_bottom = 32.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="Settings" parent="WindowLayer/SettingsWindow" unique_id=301198716 instance=ExtResource("7_8rtf6")]
+layout_mode = 2

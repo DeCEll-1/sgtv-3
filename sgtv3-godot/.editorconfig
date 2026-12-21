@@ -1,0 +1,12 @@
+# Top-most EditorConfig file
+root = true
+
+# C# files
+[*.cs]
+
+# Enforce file-scoped namespaces (C# 10+)
+csharp_style_namespace_declarations = file_scoped:error
+
+# Enforce namespaces matching folder structure (IDE0130)
+dotnet_style_namespace_match_folder = true
+dotnet_diagnostic.IDE0130.severity = error
