@@ -2,8 +2,7 @@ namespace SGTV3.Interfaces;
 
 public interface ISelectable
 {
-    void OnSelected() { }
-    void OnHoverEnter() { }
-    void OnHoverExit() { }
-    string GetSelectionText() => "undefined";
+    string SelectionText { get; }
+    void OnHoverChanged(bool hovered) { }
+    void OnSelectedChanged(bool selected) { }
 }
